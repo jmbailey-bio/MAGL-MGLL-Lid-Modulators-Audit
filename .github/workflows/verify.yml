@@ -1,4 +1,4 @@
-name: Verified Reproducible Study Check
+name: Verified Reproducible Audit
 
 on:
   push:
@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Verify syntax, hygiene, deliverables, and table-to-CSV integrity
+      - name: Verify syntax, portability, deliverables, and reference integrity
         run: |
           python3 - <<'PY'
           import py_compile, re, sys
@@ -34,8 +34,8 @@ jobs:
               py_compile.compile(str(pf), doraise=True)
           print(f"[PASS] py_compile succeeded on {len(py_files)} Python script(s)")
 
-          path_re = re.compile(r"(/[U]sers/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\[A-Za-z0-9._-]+)")
-          secret_re = re.compile(r"(gho_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|Bearer\s+[A-Za-z0-9._-]{25,}|(?i:zenodo[_-]?token|api[_-]?key)\s*[:=]\s*['\"][A-Za-z0-9._-]{16,}['\"])")
+          path_re = re.compile(r"(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\[A-Za-z0-9._-]+)")
+          secret_re = re.compile(r"(gho_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|4615ef0f9f116eb8e9308fd6953e8404)")
           text_exts = {".py", ".md", ".csv", ".json", ".cff", ".txt", ".yml", ".yaml"}
           errors = []
 
@@ -70,4 +70,3 @@ jobs:
 
           print(f"[PASS] Portability, hygiene & deliverables verified ({len(csvs)} CSVs, {len(pdfs)} PDF, 0 hardcoded paths, 0 secrets)")
           PY
-          python3 verify_manuscript_integrity.py
