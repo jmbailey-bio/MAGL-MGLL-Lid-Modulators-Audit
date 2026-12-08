@@ -1,0 +1,4 @@
+analysis_id,description,lu_terminated,lu_total,lu_rate_pct,faah_terminated,faah_total,faah_rate_pct,odds_ratio,woolf_ci95_low,woolf_ci95_high,fisher_p
+Overall_Therapeutic_LuAG_vs_FAAH,All therapeutic trials,5,15,33.333333333333336,4,24,16.666666666666668,2.5,0.5477749002526773,11.409796244984946,0.2657435147198455
+PatientOnly_CTgovFlag_LuAG_vs_FAAH,Patient-only (CT.gov healthyVolunteers=False),4,9,44.44444444444444,3,12,25.0,2.4,0.37599906097996877,15.319187194211802,0.3972136222910217
+PatientOnly_TextHeuristic_LuAG_vs_FAAH,Patient-only sensitivity (text heuristic),4,10,40.0,3,14,21.428571428571427,2.4444444444444446,0.40515297445874016,14.748277857167304,0.39263920671243324

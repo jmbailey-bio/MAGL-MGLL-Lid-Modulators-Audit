@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or empirical datasets, please cite the preprint below."
+type: software
+title: "Lid-Domain Conformational Gating, Serine Hydrolase Selectivity, and Clinical Trial Attrition Across Human Monoacylglycerol Lipase Inhibitors"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+doi: "10.5281/zenodo.24958536"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/MAGL-MGLL-Lid-Modulators-Audit"
+keywords:
+  - monoacylglycerol lipase
+  - MGLL
+  - lid-domain conformational gating
+  - serine hydrolase selectivity
+  - ABHD12
+  - PHARC syndrome
+  - CNS MPO
+  - clinical trial attrition
+preferred-citation:
+  doi: "10.5281/zenodo.24958536"
+  type: article
+  title: "Lid-Domain Conformational Gating, Serine Hydrolase Selectivity, and Clinical Trial Attrition Across Human Monoacylglycerol Lipase Inhibitors"
+  authors:
+    - family-names: "Bailey"
+      given-names: "Jacob M."
+      orcid: "https://orcid.org/0009-0000-6433-5772"
+  year: 2026
+  month: 12
+  url: "https://github.com/jmbailey-bio/MAGL-MGLL-Lid-Modulators-Audit"
