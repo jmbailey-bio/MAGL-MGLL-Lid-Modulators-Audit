@@ -1,5 +1,7 @@
 # Lid-Domain Conformational Gating, Serine Hydrolase Selectivity, and Clinical Trial Attrition Across Human Monoacylglycerol Lipase Inhibitors
 
+Passed internal AI review (2026-12-07). The public PDF differs from the reviewed PDF only by a DOI band on page one.
+
 **Author:** Jacob M. Bailey, Independent Researcher ([ORCID: 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Date:** December 7, 2026  
 **DOI:** [10.5281/zenodo.24958536](https://doi.org/10.5281/zenodo.24958536)  
