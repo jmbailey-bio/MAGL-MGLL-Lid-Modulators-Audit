@@ -1,4 +1,4 @@
-name: Verified Reproducible Study Check
+name: Source and artifact checks
 
 on:
   push:
